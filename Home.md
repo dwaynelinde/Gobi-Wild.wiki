@@ -1,1 +1,3 @@
-Welcome to the Gobi-Wild wiki!
+Gobi Wild Staging Area:
+
+-links go here-
