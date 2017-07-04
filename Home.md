@@ -6,4 +6,5 @@ wtsweigert@gmail.com<br />
 
 * Development Staging Server: http://www.lindese.com/gobiwild/
 * Client Survey: https://docs.google.com/document/d/1XQWL4H0XSi-g1IHcrj7p-yhYPOcMnfRa6znvMYM0TG4/edit?ts=5951b804
+* Project Proposal: https://docs.google.com/document/d/1N8-f89hnZ9MafAwzDdJdfGSyM1z8ktu6z66RRoA8as8/edit?ts=595ac817#
 
