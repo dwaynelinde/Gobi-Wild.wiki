@@ -7,7 +7,7 @@ wtsweigert@gmail.com<br />
 **Design Team:** Emily McKinnon, Christopher Cornwell, Kairong Xu<br />
 **Development Team:** Melissa Wong, Dwayne Linde<br />
 
-* [Development Staging Server](http://www.lindese.com/gobiwild/)
+* [Development Staging Server](http://www.lindese.com/gobiwild/wordpress/)
 * [Client Survey](https://docs.google.com/document/d/1XQWL4H0XSi-g1IHcrj7p-yhYPOcMnfRa6znvMYM0TG4/edit?ts=5951b804)
 * [Project Proposal](https://docs.google.com/document/d/1N8-f89hnZ9MafAwzDdJdfGSyM1z8ktu6z66RRoA8as8/edit?ts=595ac817#)
 * [Project Schedule](https://docs.google.com/document/d/14aiJAvFYFFgwRQ69Ni0Km6NsV1u3Tlp9zhq4pTAajW4/edit#)
