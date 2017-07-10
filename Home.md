@@ -12,7 +12,7 @@ wtsweigert@gmail.com<br />
 * [Project Proposal](https://docs.google.com/document/d/1N8-f89hnZ9MafAwzDdJdfGSyM1z8ktu6z66RRoA8as8/edit?ts=595ac817#)
 * [Project Schedule](https://docs.google.com/document/d/14aiJAvFYFFgwRQ69Ni0Km6NsV1u3Tlp9zhq4pTAajW4/edit#)
 * Information Architecture
-* [Set Up WordPress & GitHub] (http://www.lindese.com/gobiwild/wordpress/)
+* [Set Up WordPress & GitHub](http://www.lindese.com/gobiwild/wordpress/)
 * Content Layout (Wireframes)
 * Create WordPress Content & Menu System
 * Visual Design Studies
