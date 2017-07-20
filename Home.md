@@ -14,7 +14,7 @@ wtsweigert@gmail.com<br />
 * [Information Architecture](http://christophercornwell.net/class-directory/web210/info-architecture.html)
 * [Final Sitemap](http://melissawong.org/itc210/sitemap.svg)
 * [Set Up WordPress & GitHub](http://www.lindese.com/gobiwild/wordpress/)
-* Content Layout (Wireframes)
+* [Content Layout (Wireframes)](http://christophercornwell.net/class-directory/web210/Gobi-Wild-Wireframes.pdf)
 * Create WordPress Content & Menu System
 * Visual Design Studies
 * WordPress Prototype Theme Creation
