@@ -18,6 +18,6 @@ wtsweigert@gmail.com<br />
 * Create WordPress Content & Menu System
 * Visual Design Studies
 * WordPress Prototype Theme Creation
-* Design Specifications & Visual Assets
+* [Design Specifications & Visual Assets](http://christophercornwell.net/class-directory/web210/gobi-wild-brand-guide.pdf)
 * Visual Design Implementation & Development
 * WordPress integration
