@@ -3,15 +3,17 @@ We have completed the following elements, in terms of Development:
 1. Our backend WordPress PHP pages are completely coded, and they all work. The only missing element is a Paypal link; I've been communicating with the Client about this. (He made a PayPal account, but he hasn't verified his account with PayPal; this means that we can't implement his account into the PayPal code yet.) 
 
 We are using the following plugins for the Backend: 
-Contact Form 7 - provides the Contact Form. 
-Envira Gallery Lite - provides a picture gallery. 
-Post Types Order - provides support for easily moving posts around. 
-WP Migrate DB - provides support for migrating the SQL DB, from the staging server to our individual environments. 
+
+* Contact Form 7 - provides the Contact Form. 
+* Envira Gallery Lite - provides a picture gallery. 
+* Post Types Order - provides support for easily moving posts around. 
+* WP Migrate DB - provides support for migrating the SQL DB, from the staging server to our individual environments. 
 
 2. Our CSS is almost done; the only thing missing is the mobile Nav Menu. That will be coded this week. 
 
 We are using the following plugins for the Frontend: 
-Meta Slider. 
+
+* Meta Slider. 
 
 3. Administrativa: 
 
