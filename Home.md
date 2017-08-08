@@ -20,5 +20,5 @@ wtsweigert@gmail.com<br />
 * [Visual Design Studies](http://christophercornwell.net/class-directory/web210/VISUAL-DESIGN-FINAL.pdf)
 * [WordPress Prototype Theme Creation](https://docs.google.com/document/d/18KUyj7p7fZruqzmKKNekXwUoAR05DFFcsQCPBEDNZ5A/edit)
 * [Design Specifications & Visual Assets](http://christophercornwell.net/class-directory/web210/gobi-wild-brand-guide.pdf)
-* [Visual Design Implementation & Development])https://docs.google.com/document/d/18KUyj7p7fZruqzmKKNekXwUoAR05DFFcsQCPBEDNZ5A/edit)
+* [Visual Design Implementation & Development](https://docs.google.com/document/d/18KUyj7p7fZruqzmKKNekXwUoAR05DFFcsQCPBEDNZ5A/edit)
 * [WordPress integration](http://www.lindese.com/gobiwild/wordpress/)
