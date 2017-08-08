@@ -16,7 +16,7 @@ wtsweigert@gmail.com<br />
 * [Set Up WordPress & GitHub](http://www.lindese.com/gobiwild/wordpress/)
 * [Content Layout (Wireframes)](http://christophercornwell.net/class-directory/web210/Gobi-Wild-Wireframes.pdf)
 * [Create WordPress Content & Menu System]
- (https://docs.google.com/document/d/18KUyj7p7fZruqzmKKNekXwUoAR05DFFcsQCPBEDNZ5A/edit)
+(https://docs.google.com/document/d/18KUyj7p7fZruqzmKKNekXwUoAR05DFFcsQCPBEDNZ5A/edit)
 * [Visual Design Studies](http://christophercornwell.net/class-directory/web210/VISUAL-DESIGN-FINAL.pdf)
 * [WordPress Prototype Theme Creation](https://docs.google.com/document/d/18KUyj7p7fZruqzmKKNekXwUoAR05DFFcsQCPBEDNZ5A/edit)
 * [Design Specifications & Visual Assets](http://christophercornwell.net/class-directory/web210/gobi-wild-brand-guide.pdf)
