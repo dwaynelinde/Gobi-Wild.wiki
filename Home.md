@@ -21,3 +21,4 @@ wtsweigert@gmail.com<br />
 * [Design Specifications & Visual Assets](http://christophercornwell.net/class-directory/web210/gobi-wild-brand-guide.pdf)
 * [Visual Design Implementation & Development](https://docs.google.com/document/d/18KUyj7p7fZruqzmKKNekXwUoAR05DFFcsQCPBEDNZ5A/edit)
 * [WordPress integration](http://www.lindese.com/gobiwild/wordpress/)
+* [Handoff Document for Editing Website] (https://docs.google.com/document/d/1NVbrvSPV62HmsuXc-dEomXJI52-k5dVdPyDDCj_8JJg/edit?usp=sharing)
